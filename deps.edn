@@ -27,7 +27,7 @@
         ;; longer builds. Fixed upstream; this pin is past that fix.
         jolt-lang/http-client
         {:git/url "https://github.com/jolt-lang/http-client"
-         :git/sha "2fb8a981972b67631150e81765de58d822a99e54"}
+         :git/sha "4763b4682002e9233822fccff74b8d295e3c3ad8"}
         ;; Pure-Clojure JSON, and the host API it needs under jolt: data.json's
         ;; date writers use java.time.format.DateTimeFormatter, which RFC 0008
         ;; moves out of jolt core into jolt-lang/time — jolt's load error says

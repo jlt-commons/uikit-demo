@@ -27,7 +27,7 @@
         ;; longer builds. Fixed upstream; this pin is past that fix.
         jolt-lang/http-client
         {:git/url "https://github.com/jolt-lang/http-client"
-         :git/tag "v0.1.13" :git/sha "4763b4682002e9233822fccff74b8d295e3c3ad8"}
+         :git/tag "v0.1.15" :git/sha "8c87f258153581d0e98bf556b0b2e091eae0339e"}
         ;; Pure-Clojure JSON, and the host API it needs under jolt: data.json's
         ;; date writers use java.time.format.DateTimeFormatter, which RFC 0008
         ;; moves out of jolt core into jolt-lang/time — jolt's load error says
@@ -42,7 +42,7 @@
         ;; docstring, which jolt 0.8.x rejects as an invalid ns form.
         io.github.jolt-lang/time
         {:git/url "https://github.com/jolt-lang/time"
-         :git/tag "v0.0.23" :git/sha "1b74f7794a5c25d678d40da0000f947ba7b61fdb"}}
+         :git/tag "v0.1.2" :git/sha "ee6a3d33b74c7aef96ec096c254e5427a8a624c8"}}
 
  :aliases {:demo {:main-opts ["-m" "demo.core"]}}
 
